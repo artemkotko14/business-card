@@ -1,0 +1,62 @@
+body {
+  margin: 20px;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0fff0;
+}
+
+@keyframes myAnimation {
+  0% {
+    left: -200px;
+    top: 0px;
+  }
+  25% {
+    left: 200px;
+    top: 0px;
+  }
+  50% {
+    left: 200px;
+    top: 200px;
+  }
+  75% {
+    left: -200px;
+    top: 200px;
+  }
+  100% {
+    left: 0px;
+    top: 0px;
+  }
+}
+.avatar {
+  width: 150px;
+  margin: -30px 0 0 0;
+}
+
+.card {
+  width: 350px;
+  margin: 0 auto;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  background: #fbec5d;
+  color: #3d2b1f;
+  border: 2px solid #da9100;
+  position: relative;
+  animation-name: myAnimation;
+  animation-duration: 10s;
+  animation-delay: 1s;
+}
+.card:hover {
+  background: #da9100;
+  color: #fbec5d;
+  border: 3px solid #3d2b1f;
+  box-shadow: #3d2b1f 0px 5px 15px;
+}
+
+.img-wrapper {
+  overflow: hidden;
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
